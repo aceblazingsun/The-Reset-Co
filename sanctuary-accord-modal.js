@@ -38,8 +38,8 @@
     },
     {
       num: '06',
-      title: 'Acoustic Peace & Cohort Decorum (12 Guests)',
-      desc: 'Cohorts are limited to 12 guests to maintain serenity. Personal loud music is not allowed; our faculty uses acoustic speakers solely for sacred Om chanting and soothing sounds. Commercial filming is permitted with prior coordination.'
+      title: 'Acoustic Peace & Cohort Decorum (Max 10 Guests)',
+      desc: 'Cohorts are strictly capped at 10 guests across 5 handcrafted earthen suites (minimum 8 guests) to maintain serenity. Personal loud music is not allowed; our faculty uses acoustic speakers solely for sacred Om chanting and soothing sounds. Commercial filming is permitted with prior coordination.'
     },
     {
       num: '07',

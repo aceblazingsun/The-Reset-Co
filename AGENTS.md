@@ -30,7 +30,7 @@ When the user types `/graphify` or `$graphify`, use the installed graphify skill
 
 ### 2. Confirmed Business Rules (Strict Source of Truth)
 - **Confirmed Residency Dates:** December 23–27, 2026 (4 Nights / 5 Days). Check-in Dec 23 (12 PM), Check-out Dec 27 (11 AM).
-- **Cohort Capacity:** Strictly capped at **8–10 guests across 5 handcrafted earthen mud suites** to maintain clinical depth and unhurried doctor-patient interaction. Minimum confirmation threshold: 6 guests.
+- **Cohort Capacity:** Strictly capped at **8–10 guests across 5 handcrafted earthen mud suites** to maintain clinical depth and unhurried doctor-patient interaction. Minimum confirmation threshold: 8 guests.
 - **Domestic All-Inclusive Pricing (2 Pathways Only):**
   1. *The Awakening Pathway:* **₹27,990** (General burnout, modern screen fatigue & circadian reset, 2 days Bahya Basti, high-altitude stargazing, trails with Daisy 🐾, Tratak flame meditation, and Reflective Samvada mindful life dialogue)
   2. *The Deep Rejuvenation:* **₹35,990** (Prolonged desk posture, physical stiffness & deep sensory renewal, 3 days Bahya Basti, Netra Tarpana with Triphala Ghrita, mindful Himalayan pottery workshop, Tibetan sound healing, and fireside acoustic music jamming session)
